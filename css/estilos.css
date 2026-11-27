@@ -1,0 +1,307 @@
+:root {
+    --color-primario: #203f48;
+    --color-secundario: #1765b5;
+    --fondo: #f5f7fa;
+    --texto: #263238;
+    --blanco: #ffffff;
+    --borde: #dce4e8;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    color: var(--texto);
+    background: var(--fondo);
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: var(--color-secundario);
+    text-underline-offset: 3px;
+}
+
+a:focus-visible {
+    outline: 3px solid #d59231;
+    outline-offset: 4px;
+}
+
+header {
+    background: var(--blanco);
+    text-align: center;
+    padding: 44px 24px 34px;
+}
+
+header img {
+    margin: 0 auto 18px;
+    width: 180px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--color-primario);
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(1.7rem, 4vw, 2.6rem);
+    margin: 0;
+    letter-spacing: -0.035em;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin: 0 0 20px;
+    letter-spacing: -0.025em;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin: 20px 0 12px;
+}
+
+nav {
+    background: var(--color-primario);
+    padding: 10px 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 10px 16px;
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background: #365963;
+}
+
+main {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 32px 24px 48px;
+}
+
+section {
+    margin: 0 0 28px;
+    padding: 32px;
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+}
+
+#nosotros {
+    background: #eaf2f3;
+    border-color: #d1e1e4;
+    padding: 40px;
+}
+
+#nosotros p {
+    max-width: 850px;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+section p:last-child {
+    margin-bottom: 0;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.tarjetas article {
+    flex: 1 1 250px;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    background: var(--fondo);
+}
+
+.tarjetas h3 {
+    margin-top: 0;
+    min-height: 2.5em;
+}
+
+figure {
+    margin: 0 0 16px;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: .8rem;
+    color: #50636b;
+    margin-top: 8px;
+}
+
+article ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+article li {
+    margin-bottom: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: .95rem;
+}
+
+caption {
+    text-align: left;
+    font-weight: 600;
+    margin: 12px 0;
+    color: var(--color-primario);
+}
+
+th,
+td {
+    border: 1px solid var(--borde);
+    padding: 14px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+thead {
+    background: var(--color-primario);
+    color: var(--blanco);
+}
+
+tbody tr:nth-child(even) {
+    background: #edf3f5;
+}
+
+tbody tr:nth-child(odd) {
+    background: var(--blanco);
+}
+
+tbody th {
+    font-weight: 600;
+}
+
+address {
+    font-style: normal;
+}
+
+#contacto address {
+    padding: 20px;
+    background: var(--fondo);
+    border-radius: 10px;
+}
+
+#contacto>p:last-child a {
+    display: inline-block;
+    background: var(--color-secundario);
+    color: var(--blanco);
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#contacto>p:last-child a:hover {
+    background: #104e90;
+}
+
+footer {
+    background: var(--color-primario);
+    color: var(--blanco);
+    padding: 28px 24px;
+    text-align: center;
+    font-size: .9rem;
+}
+
+footer p {
+    margin: 12px 0 0;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 28px 16px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 4px;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    main {
+        padding: 20px 12px 28px;
+    }
+
+    section,
+    #nosotros {
+        padding: 20px 16px;
+        margin-bottom: 18px;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+    }
+
+    .tarjetas article {
+        flex: 1 1 auto;
+        padding: 16px;
+    }
+
+    .tarjetas h3 {
+        min-height: 0;
+    }
+
+    table {
+        font-size: .8rem;
+    }
+
+    th,
+    td {
+        padding: 8px 5px;
+    }
+
+    #contacto address {
+        padding: 12px;
+    }
+}
