@@ -1,6 +1,6 @@
 :root {
-    --color-primario: #203f48;
-    --color-secundario: #1765b5;
+    --color-primario: #0f172a;
+    --color-secundario: #0284c7;
     --fondo: #f5f7fa;
     --texto: #263238;
     --blanco: #ffffff;
@@ -48,8 +48,16 @@ section { margin: 0 0 28px; padding: 32px; background: var(--blanco); border: 1p
 #nosotros p { max-width: 850px; }
 p { margin: 0 0 16px; }
 section p:last-child { margin-bottom: 0; }
+.aviso-disponibilidad {
+    background: #e0f2fe;
+    border-left: 4px solid var(--color-secundario);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 20px;
+}
 .tarjetas { display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch; }
-.tarjetas article { flex: 1 1 250px; min-width: 0; padding: 20px; border: 1px solid var(--borde); border-radius: 12px; background: var(--fondo); }
+.tarjetas article { flex: 1 1 calc(50% - 10px); min-width: 0; padding: 20px; border: 1px solid var(--borde); border-radius: 12px; background: var(--fondo); }
 .tarjetas h3 { margin-top: 0; min-height: 2.5em; }
 figure { margin: 0 0 16px; }
 figure img { width: 100%; border-radius: 8px; }
